@@ -79,14 +79,14 @@ our choice, to get a nice coordinated environment.
  to generate colors from an image. [Here](http://blog.z3bra.org/2015/06/vomiting-colors.html) 
  is an excellent writeup on this topic.
 
-2. Use Gimp, or online tool like [palettefx](http://www.palettefx.com), to get the image
+2. Use Gimp, or an online tool like [palettefx](http://www.palettefx.com), to get the image
 color palette and pick colors from it. You can also use [this](http://www.paletton.com) to
  get complementary colors.
 
 You can also use tools like [terminal.sexy](http://terminal.sexy) to test and tweak your colorscheme.
 
 Regardless of the method you choose, you should have atleast 8 colors - 2 for foreground and background, 
-and 5 for red to cyan. I mostly use the same colors for normal and bold, eliminating the 
+and 6 for red to cyan. I mostly use the same colors for normal and bold, eliminating the 
 need of further colors. However, I do recommend choosing 4 more colors. 2 shades of 
 dark gray (for colors 0 and 8), and 2 shades of light gray (for colors 7 and 15). While 
 not necessary, they come in quite handy for colorscheme elements like line numbers and visual, 
